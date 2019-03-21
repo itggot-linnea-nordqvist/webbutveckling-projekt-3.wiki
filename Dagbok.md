@@ -1,4 +1,7 @@
-###2019-03-14
+### 2019-03-21
+Gjorde klart min layout till home-page. Lade in cirklarna och använde border-radius för att göra dem runda. Jag lade även in små divar i större boxar och använde position: relative för att positionera dem där jag ville. De syntes dock över headern vilket jag inte ville så löste det genom att ge headern en högre z-index. Gjorde även kategorisidan med en ganska enkel grid-template-area och använde div:ar i andra div:ar för att göra min kategorititel och använde position: relative även där tillsamman med justify-items: center för att få den på rätt ställe då relative ändras från sin normala position vilket passade bäst. Har även börjat länka ihop mina sidor i menyn från HTML. Nästa gång så ska jag göra klart min layout till resterande sidor då jag inte har så mycket kvar, samt redigera och lägga in bilder. Jag lade även in en transition på mina cirklar på första sidan så de går från cirklar till kvadrater när man hovrar över dem genom att ändra border-radius från 50% till 3%.  
+
+### 2019-03-14
 Skrev en funktion i javascript när jag gjorde min menu och länkade funktionen i HTML. I menyn gjorde jag en lista med alla mina kategorier. Nästa gång ska jag skapa mina sidor och länka ihop dem. Började även på mitt grid till första sidan men hade lite problem med grid-template-areas tills jag insåg att jag bara tänkt helt fel. Gjorde även en box bredvid kundvagnen där man ska kunna söka (ej fungerande). 
 
 ### 2019-03-07
